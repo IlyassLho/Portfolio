@@ -7,7 +7,7 @@ const Dock = () => {
       id: "github",
       icon: <Github size={20} />,
       label: "GitHub",
-      url: "https://github.com/lilyaaas",
+      url: "https://github.com/vixpir",
     },
     {
       id: "linkedin",

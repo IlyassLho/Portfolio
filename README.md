@@ -109,7 +109,7 @@ I designed this site to leave a lasting impression: a deep midnight eggplant col
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/lilyaaas/portfolio.git
+git clone https://github.com/vixpir/portfolio.git
 cd portfolio
 ```
 
@@ -219,7 +219,7 @@ This portfolio is deployed on [**Netlify**](https://www.netlify.com/). To deploy
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilyas-lhouari/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lilyaaas)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vixpir)
 [![Portfolio](https://img.shields.io/badge/Portfolio-d083a0?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ilyaslhouari.netlify.app/)
 
 </div>

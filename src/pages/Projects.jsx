@@ -24,7 +24,7 @@ function Projects() {
       descKey: "project_portfolio_desc",
       img: portfolioImg,
       tags: ["React.js", "Vite", "i18next", "Tailwind", "Framer Motion"],
-      github: "https://github.com/lilyaaas/portfolio",
+      github: "https://github.com/vixpir/portfolio",
       demo: "https://ilyaslhouari.netlify.app/",
     },
     {
@@ -38,7 +38,7 @@ function Projects() {
         "Axios",
         "Tailwind CSS",
       ],
-      github: "https://github.com/lilyaaas/movie-app",
+      github: "https://github.com/vixpir/movie-app",
       demo: "https://ilyflicks.netlify.app/",
     },
     {
@@ -56,7 +56,7 @@ function Projects() {
         "Postman",
         "Sanctum",
       ],
-      github: "https://github.com/lilyaaas/FullStack-Food-Delivery-app",
+      github: "https://github.com/vixpir/FullStack-Food-Delivery-app",
       demo: "",
     },
     {
