@@ -12,9 +12,16 @@ import About from "./pages/About";
 import Project from "./pages/Projects";
 import Contact from "./pages/contact";
 import Footer from "./pages/Footer";
+import Maintenance from './pages/Maintenance';
+
+const IS_MAINTENANCE = import.meta.env.VITE_MAINTENANCE_MODE === 'true';
 
 function App() {
   const [isLoading, setIsLoading] = useState(true);
+
+  if (IS_MAINTENANCE) {
+    return <Maintenance />;
+  }
 
   return (
     <>
